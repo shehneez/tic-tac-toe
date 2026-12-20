@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  color: rgb(237, 188, 188);
+  background-color: rgb(149, 154, 244);
+}
+
+#main-header {
+  background-color: rgb(56, 71, 202);
+  color: rgb(220, 241, 245);
+  padding: 2rem 5%;
+  text-align: center;
+}
+
+.btn {
+  font: inherit;
+  padding: 0.5rem 1.5rem;
+  background-color: rgb(72, 59, 148);
+  border: 1px solid rgb(234, 210, 192);
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-alt {
+  background-color: rgb(15, 62, 104);
+  border-color: rgb(136, 136, 234);
+  color: antiquewhite;
+}
+
+.btn:hover {
+  background-color: rgb(104, 43, 226);
+  border-color: antiquewhite;
+}
+
+.btn-alt:hover {
+  background-color: rgb(93, 109, 187);
+  border-color: transparent;
+}
